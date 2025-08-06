@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "978332404111",
+    "project_id": "myday-ayinachiso",
+    "storage_bucket": "myday-ayinachiso.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978332404111:android:cd63fb9fc891f922b5e3fa",
+        "android_client_info": {
+          "package_name": "com.myday.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4oET0svct1FzOVeJXR0QryR0JMeuQOU0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
